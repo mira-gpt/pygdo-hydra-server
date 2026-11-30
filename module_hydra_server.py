@@ -7,6 +7,9 @@ from gdo.date.GDT_Duration import GDT_Duration
 class module_hydra_server(GDO_Module):
     """Hydra server: monitors are addressed solely by bearer tokens."""
 
+    def gdo_licenses(self) -> dict[str, str]:
+        return {'MIT': 'LICENSE'}
+
     def gdo_classes(self) -> list[type[GDO]]:
         from gdo.hydra_server.GDO_HydraMonitor import GDO_HydraMonitor
         from gdo.hydra_server.GDO_HydraHistory import GDO_HydraHistory
